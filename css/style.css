@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans');
+@font-face{
+
+font-family: 'museo_sans_cyrl_500';
+
+src: url('../fonts/museo_sans_cyrl_500.eot');
+
+src: url('../fonts/museo_sans_cyrl_500.eot?iefix') format('eot'),
+
+url('../fonts/museo_sans_cyrl_500.woff') format('woff'),
+
+url('../fonts/museo_sans_cyrl_500.ttf') format('truetype'),
+
+url('../fonts/museo_sans_cyrl_500.svg#museo_sans_cyrl_500') format('svg');
+
+font-weight: normal;
+
+font-style: normal;
+
+}
+@font-face{
+
+font-family: 'museo_sans_cyrl_300';
+
+src: url('../fonts/museo_sans_cyrl_300.eot');
+
+src: url('../fonts/museo_sans_cyrl_300.eot?iefix') format('eot'),
+
+url('../fonts/museo_sans_cyrl_300.woff') format('woff'),
+
+url('../fonts/museo_sans_cyrl_300.ttf') format('truetype'),
+
+url('../fonts/museo_sans_cyrl_300.svg#museo_sans_cyrl_300') format('svg');
+
+font-weight: normal;
+
+font-style: normal;
+
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {
+margin: 0;
+padding: 0;
+border: 0;
+outline: 0;
+font-weight: inherit;
+font-style: inherit;
+font-size: 100%;
+font-family: inherit;
+vertical-align: baseline;
+}
+/* remember to define focus styles! */
+:focus {
+outline: 0;
+}
+body {
+font-family:museo_sans_cyrl_300,arial;
+font-size: 14px;
+line-height: 1;
+color: #000000;
+background: #ffffff url("../images/bg.png") repeat-y scroll right 0;
+}
+body.err404{
+background:#0c070c url("../images/404_bg.png") no-repeat scroll center 0 / 100% auto;
+}
+body.success{
+	background: #1676a8;
+}
+a {
+	color: #323232;
+}
+ol, ul {
+list-style: none;
+}
+/* tables still need 'cellspacing="0"' in the markup */
+table {
+border-collapse: separate;
+border-spacing: 0;
+}
+caption, th, td {
+text-align: left;
+font-weight: normal;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+content: "";
+}
+blockquote, q {
+quotes: "" "";
+} 
+section{
+	float: left;
+    width: 100%;
+	min-width: 320px;
+}
+.section_1{
+	
+	padding: 35px 0;
+	
+}
+.section_2{
+	
+	padding-bottom: 45px;
+}
+
+.block {
+margin: 0 auto;
+    max-width: 100%;
+    padding: 0;
+    width: 100%;
+}
+.block_in {
+	
+	padding: 0 40px;
+}
+.topblock1 {
+	float: left;
+}
+.topblock2 {
+	float: right;
+	margin-top: 14px;
+}
+.topblock2 a{
+	 background: #00c258 none repeat scroll 0 0;
+    border-radius: 5px;
+    color: #ffffff;
+    font-family: museo_sans_cyrl_500,arial;
+    font-size: 13px;
+    padding: 10px 17px;
+    text-decoration: none;
+}
+.topblock2 a:hover {
+    background: #00a137 none repeat scroll 0 0;
+    
+}
+.sblock {
+	margin: 98px 0 0 20%;
+    width: 444px;
+}
+.sblock p {
+
+}
+.sb1 {
+	float: left;
+    font-size: 14px;
+    margin-bottom: 55px;
+    text-transform: uppercase;
+    width: 100%;
+	color: #ff291d;
+}
+.sb2 {
+	float: left;
+    width: 100%;
+	font-size: 38px;
+	 margin-bottom: 34px;
+	 
+}
+.sb3 {
+	color: #959da0;
+    float: left;
+    font-family: Open Sans;
+    font-size: 18px;
+    margin-bottom: 60px;
+    width: 100%;
+	line-height: 25px;
+}
+.sb4 {
+	float: left;
+    width: 100%;
+}
+.sb4 a{
+	background: #00c258  none repeat scroll 0 0;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 13px 33px;
+    text-decoration: none;
+	font-family: museo_sans_cyrl_500;
+}
+.sb4 a:hover {
+    background: #00a137 none repeat scroll 0 0;
+   
+}
+.sb11{
+	float: left;
+    font-size: 18px;
+    margin-bottom: 65px;
+   
+    width: 100%;
+}
+.sb11 a{
+	color: #ff2c2c;
+}
+.sb11 a:hover{
+	text-decoration: none;
+}
+.err404 .sblock {
+  margin: 67px 0 0 10%;
+text-align: center;
+    width: 575px;  
+}
+.err404 .sblock  div{
+    
+}
+.err404 .sblock .sb404{
+    color: #ff7212;
+    font-size: 24px;
+}
+.err404 .sblock .sb4042{
+   color: #454247;
+    font-size: 14px;
+    margin-top: 15px;
+    line-height: 18px;
+}
+.sb404 {
+	
+}
+.pl1 {
+	position: absolute;
+    right: 118px;
+    top: 147px;
+}
+.pl2{
+	position: absolute;
+    right: 88px;
+    bottom: 150px;
+}
+
+@media screen and (max-width: 1340px) {
+.sblock {
+    margin-left: 10%;
+   
+}
+}
+@media screen and (max-width: 1200px) {
+.sblock {
+    margin-left: 5%;
+   
+}
+}
+@media screen and (max-width: 1140px) {
+.sblock {
+    margin-left: 0%;
+   
+}
+}
+@media screen and (max-width: 1000px) {
+.sblock {
+    width: 380px;
+   
+}
+.sb2 {
+   
+    font-size: 42px;
+   
+}
+
+}
+@media screen and (max-width: 970px) {
+.sblock {
+   margin: 67px auto 0;
+    text-align: center;
+    width: 382px;
+}
+.section_2 {
+   // background: #ffffff url("../images/bg_mob.png") no-repeat scroll center 363px;
+}
+.err404 .section_2 {
+    //background: none;
+}
+body {
+background: #ffffff url("../images/bg_mob.png") no-repeat scroll center 363px;
+
+}
+
+}
+@media screen and (max-width: 800px) {
+
+.err404 .sblock {
+ margin: 67px auto 0 ;
+  
+}
+.topblock_new {
+    
+    
+    padding: 10px;
+    
+}
+}
+@media screen and (max-width: 630px) {
+.err404 .section_2 {
+    background: none;
+}
+body.err404  {
+background: #0b070c url("../images/404_mobile_bg.png") no-repeat scroll center bottom / 100% auto;
+//min-height: 580px;
+}
+.err404 .sblock {
+  width: 100%;
+  
+}
+.err404 .sblock div {
+    width: 100%;
+}
+.err404 .sblock div img {
+    width: 100%;
+}
+.err404 .sblock p {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+}
+@media screen and (max-width: 480px) {
+.block_in {
+    padding: 0 10px;
+}
+
+
+.block_in {
+	
+	
+}
+.err404 .sblock p {
+    color: #ffffff;
+    font-size: 16px;
+}
+}
+@media screen and (max-width: 380px) {
+.topblock1 {
+    float: none;
+    text-align: center;
+}
+.topblock2 {
+    float: none;
+    margin-top: 34px;
+    text-align: center;
+}
+.logo {
+    margin: 0 auto;
+    position: relative;
+    width: 199px;
+}
+}
+.err404 .section_2 {
+    padding-bottom: 34px;
+}
+.logo a span {
+	background:  url("../images/palka_06.jpg") no-repeat scroll 100% center;
+    color: #878788;
+    font-size: 16px;
+    font-weight: 700;
+    left: 36px;
+    padding: 2px 0;
+    position: absolute;
+    top: 5px;
+    width: 131px;
+	text-align: left;
+}
+.logo  {
+	position: relative;
+}
+.logo a {
+	text-decoration: none;
+}
+.topblock_new {
+	float: left;
+    margin-top: 240px;
+    width: 100%;
+}
+
+.topblock_new2 {
+	
+}
+.topblock_new2 a{
+	color: #878788;
+    float: left;
+    font-size: 16px;
+    margin-top: 6px;
+    text-decoration: none;
+}
+.topblock_new  .logo{
+	float: left;
+    width: 185px;
+	 
+}
+.topblock_new .logo img {
+    float: left;
+    width: auto!important;
+}
+.err404 .topblock_new2 a{
+	color: #454247;
+    
+}
+.err404  .logo a span {
+    background: rgba(0, 0, 0, 0) url("../images/palka2.png") no-repeat scroll 100% center;
+    color: #454247;
+    
+}
+.err404 .topblock_new {
+    float: none;
+    margin: 170px auto 0;
+    width: 320px!important;
+}
